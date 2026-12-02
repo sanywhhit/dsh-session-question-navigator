@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "title": {
+    "en": "My DSH plugins",
+    "zh": "我的 DSH 插件"
+  },
+  "description": {
+    "en": "Community DSH bundles",
+    "zh": "社区 DSH 插件"
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "zh": "效率"
+        }
+      }
+    },
+    "labels": {
+      "community": {
+        "title": {
+          "en": "Community",
+          "zh": "社区"
+        }
+      }
+    },
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "@local/session-question-navigator",
+      "title": {
+        "en": "Session question navigator",
+        "zh": "会话提问导航"
+      },
+      "description": {
+        "en": "Lists every question asked in the current DSH session and jumps to it in the conversation.",
+        "zh": "会话标题栏里的提问列表：按日期分组，可搜索、用日历按日过滤、正序/倒序排列，点击跳转到对话中的位置。"
+      },
+      "icon": "./icon.svg",
+      "author": "sanywhhit",
+      "homepage": "https://github.com/sanywhhit/dsh-session-question-navigator",
+      "repository": {
+        "url": "https://github.com/sanywhhit/dsh-session-question-navigator"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "dsh-plugin",
+          "questions",
+          "navigation",
+          "session"
+        ],
+        "labels": [
+          "community"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796178499,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/sanywhhit/dsh-session-question-navigator.git",
+            "commit": "600b7b726c3421aa41dacbd955f39c289596d8c7"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
