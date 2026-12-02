@@ -164,16 +164,21 @@ if ($Push) {
     Invoke-Git @('remote', 'set-url', 'origin', $installUrl) | Out-Null
   }
   Write-Host "pushing to $installUrl ..."
+  $gitPrefix = @()
   if ($TokenFile -ne '') {
     if (-not (Test-Path -LiteralPath $TokenFile)) { throw "token file not found: $TokenFile" }
     $token = (Get-Content -LiteralPath $TokenFile -Raw).Trim()
     $basic = [Convert]::ToBase64String([System.Text.Encoding]::ASCII.GetBytes("x-access-token:$token"))
-    # One command only: the header lives in this argument list, never in .git/config.
-    & git -c "http.extraheader=AUTHORIZATION: basic $basic" push -u origin main --tags
-  } else {
-    & git push -u origin main --tags
+    # The header lives in this argument list only, never in .git/config.
+    $gitPrefix = @('-c', "http.extraheader=AUTHORIZATION: basic $basic")
   }
-  if ($LASTEXITCODE -ne 0) {
+  & git @gitPrefix push -u origin main
+  $mainFailed = $LASTEXITCODE -ne 0
+  if (-not $mainFailed) {
+    # Re-tagging an existing version is not a fast-forward, so the tag is forced.
+    & git @gitPrefix push -f origin "refs/tags/v$version"
+  }
+  if ($mainFailed -or $LASTEXITCODE -ne 0) {
     Write-Host ''
     Write-Host "push failed. If the repository does not exist yet, create it first:" -ForegroundColor Yellow
     Write-Host "  https://github.com/new?name=$Repo" -ForegroundColor Yellow
