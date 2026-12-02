@@ -29,7 +29,7 @@
   },
   "plugins": [
     {
-      "name": "@local/session-question-navigator",
+      "name": "@sanywhhit/dsh-session-question-navigator",
       "title": {
         "en": "Session question navigator",
         "zh": "会话提问导航"
@@ -59,11 +59,11 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1796178499,
+          "publishTimestamp": 1796178779,
           "source": {
             "type": "git",
             "url": "https://github.com/sanywhhit/dsh-session-question-navigator.git",
-            "commit": "600b7b726c3421aa41dacbd955f39c289596d8c7"
+            "commit": "136edbcb95a98215c67074e657e3af94b9cf2155"
           },
           "engines": {
             "dsh": ">=0.2.2-0 <0.3.0"
