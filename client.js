@@ -13,7 +13,7 @@
  * conversation scrollport to it.
  */
 window.__ModuleLoader__.load({
-  id: '@local/session-question-navigator',
+  id: '@sanywhhit/dsh-session-question-navigator',
   factory(require) {
     const React = require('react')
     const ReactDOM = require('react-dom')
