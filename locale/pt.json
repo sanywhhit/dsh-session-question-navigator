@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Navegador de perguntas da sessão",
+    "description": "Adiciona uma lista de perguntas ao cabeçalho da sessão: agrupada por dia, com pesquisa por palavra-chave, filtro por uma data escolhida num calendário e ordenação crescente ou decrescente; ao escolher uma pergunta salta para a sua posição na conversa e os turnos ainda não carregados são carregados primeiro. Lê apenas a sessão aberta e precisa da vista Chat para localizar a mensagem."
+  }
+}

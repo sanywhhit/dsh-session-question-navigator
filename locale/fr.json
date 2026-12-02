@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Navigateur de questions de session",
+    "description": "Ajoute une liste de questions dans l'en-tête de la session : regroupées par jour, avec recherche par mot-clé, filtre par une date choisie dans un calendrier et tri croissant ou décroissant ; choisir une question saute à sa position dans la conversation et les tours non encore chargés sont chargés d'abord. Ne lit que la session ouverte et nécessite la vue Chat pour localiser le message."
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session question navigator",
+    "description": "Lists every question you asked in the current session from the conversation header, grouped by day, searchable by keyword, filterable by a date picked from a calendar, and sortable oldest-first or newest-first; pick one to jump to it in the transcript, and turns outside the loaded window are paged in first. Reads only the open session, and the Chat view must be the active view to land on a row.",
+    "detail": "docs/DETAIL.md"
+  }
+}

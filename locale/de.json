@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sitzungs-Fragen-Navigator",
+    "description": "Fügt dem Sitzungs-Header eine Fragenliste hinzu: nach Tag gruppiert, mit Stichwortsuche, Datumsfilter über einen Kalender und auf- bzw. absteigender Sortierung; die Wahl einer Frage springt zu ihrer Stelle im Gespräch, noch nicht geladene Turns werden vorher geladen. Liest nur die geöffnete Sitzung und braucht die Ansicht „Chat“, um die Nachricht zu finden."
+  }
+}

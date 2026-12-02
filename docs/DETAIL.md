@@ -1,0 +1,1 @@
+![A question list beside the conversation, with the chosen question jumping to its message](preview.svg)

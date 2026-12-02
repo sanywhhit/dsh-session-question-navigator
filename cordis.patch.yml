@@ -1,0 +1,3 @@
+- insert:
+    - id: session-question-navigator
+      name: '@local/session-question-navigator'

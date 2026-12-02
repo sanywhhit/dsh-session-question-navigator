@@ -1,0 +1,51 @@
+{
+  "name": "@local/session-question-navigator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lists every question asked in the current DSH session and jumps to it in the conversation.",
+  "author": "sanywhhit",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanywhhit/dsh-session-question-navigator.git"
+  },
+  "homepage": "https://github.com/sanywhhit/dsh-session-question-navigator#readme",
+  "bugs": {
+    "url": "https://github.com/sanywhhit/dsh-session-question-navigator/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "questions",
+    "navigation",
+    "session"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-0 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}
